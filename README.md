@@ -1,0 +1,2 @@
+# Netflix_Trends_and_Content_Analysis_Dashboard
+Netflix_Trends_and_Content_Analysis by python(pandas), postgresql and powerBI
